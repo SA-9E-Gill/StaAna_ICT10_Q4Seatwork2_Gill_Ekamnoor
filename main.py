@@ -8,7 +8,7 @@ class Classmate:
         self.favorite_subject = favorite_subject
 
     def introduce(self):
-        return f"Hi! I am {self.name} from section {self.section}. My favorite subject is {self.favorite_subject}."
+        return f"Hello, I am {self.name} from section {self.section}. My favorite subject is {self.favorite_subject}."
 
 # ✅ Allowed subjects only
 allowed_subjects = [
